@@ -21,7 +21,7 @@ Scripts should be run in the following order:
 3. 3_ALDEx2.R to test for ASV that have significantly greater relative abundance in one condition compared to another
 4. 4_heatmaps_ALDEx2.R to create visual representations (heatmaps) of the results of the tests run in the ALDEx2.R script
 
-If you'd like to run the scripts with slurm, you can use the run_Rscripts_all.slurm file. Check the beginning of each of the associated R scripts (file names ending in _slurm.R) for customizable input options. Each of the four R scripts require specification of the data file(s) to use, while other options have defaults set.
+If you'd like to run the scripts with slurm, you can use the run_Rscripts_all.slurm file. Check the beginning of each of the associated R scripts (file names ending in _slurm.R) for customizable input options. Each of the four R scripts require specification of the data file(s) to use, while other options have defaults set. Run using `sbatch run_Rscripts_all.slurm`.
 
 # Output
 Output files:
@@ -47,3 +47,5 @@ The heatmap for the habit differential abundance analysis test showing ASV that 
 
 The heatmap for the habit differential abundance analysis test showing ASV that are significantly different between spring and winter plants at Spillman Farm only. Only significant (p < 0.05) comparisons are shown.
 ![Heatmap with ASV that are significantly different between spring and winter plants at Spillman Farm.](its.habit.spillman.root.rounded.aldex.heatmap.reorder.png)
+
+The results of the PERMANOVA show that rep, location, tolerance and the location:tolerance interaction all significantly (p < 0.05) affect the fungal community composition of the samples, with location explaining the greatest amount of the variance (51%).
